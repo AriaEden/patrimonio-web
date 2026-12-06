@@ -296,6 +296,7 @@
     }
     const stopBtn = document.getElementById('ariaStopVoiceBtn');
     if (stopBtn) stopBtn.hidden = true;
+    document.querySelectorAll('.aria-orb-core, .aria-orb-mini').forEach(el => el.classList.remove('is-speaking'));
   }
 
   function speakNatural(text) {
@@ -308,9 +309,13 @@
     utter.rate = 0.98;
     utter.pitch = 1.02;
     const stopBtn = document.getElementById('ariaStopVoiceBtn');
-    utter.onstart = () => { if (stopBtn) stopBtn.hidden = false; };
-    utter.onend = () => { if (stopBtn) stopBtn.hidden = true; };
-    utter.onerror = () => { if (stopBtn) stopBtn.hidden = true; };
+    const setSpeaking = (on) => {
+      if (stopBtn) stopBtn.hidden = !on;
+      document.querySelectorAll('.aria-orb-core, .aria-orb-mini').forEach(el => el.classList.toggle('is-speaking', on));
+    };
+    utter.onstart = () => setSpeaking(true);
+    utter.onend = () => setSpeaking(false);
+    utter.onerror = () => setSpeaking(false);
     window.speechSynthesis.speak(utter);
   }
 
@@ -332,14 +337,21 @@
       <button
         type="button"
         id="ariaFab"
-        class="aria-fab"
+        class="aria-fab aria-fab-orb"
         aria-label="Abrir asistente Aria por voz o por escrito. Atajo de teclado: Alt más A"
         aria-expanded="false"
         aria-controls="ariaPanel"
         title="Habla o escribe con Aria (Alt + A)"
       >
-        <span class="aria-fab-icon" aria-hidden="true">🎙️</span>
-        <span class="aria-fab-label">Pregúntale a Aria</span>
+        <span class="aria-label-pill">
+          <span class="aria-label-title">✨ Pregúntale a Aria</span>
+          <span class="aria-label-sub">🎙️ Voz o ✍️ Texto · Alt+A</span>
+        </span>
+        <span class="aria-orb-wrapper" aria-hidden="true">
+          <span class="aria-pulse-ring"></span>
+          <span class="aria-pulse-ring"></span>
+          <span class="aria-orb-core"></span>
+        </span>
       </button>
 
       <section
@@ -353,7 +365,7 @@
       >
         <header class="aria-header">
           <div class="aria-header-info">
-            <span class="aria-avatar" aria-hidden="true">✨</span>
+            <span class="aria-orb-mini" aria-hidden="true"></span>
             <div>
               <h2 id="ariaTitle" class="aria-title">Aria · Guía Inclusiva</h2>
               <p id="ariaSubtitle" class="aria-subtitle">Voz o Texto · Actinver, Bitso e Híbrido</p>
@@ -516,6 +528,7 @@
       }
       micBtn.classList.remove('is-listening');
       micBtn.setAttribute('aria-pressed', 'false');
+      document.querySelectorAll('.aria-orb-core, .aria-orb-mini').forEach(el => el.classList.remove('is-listening'));
       const lbl = micBtn.querySelector('.aria-mic-text');
       if (lbl && hasSpeechRec) lbl.textContent = 'Hablar';
     }
@@ -536,6 +549,7 @@
           isListening = true;
           micBtn.classList.add('is-listening');
           micBtn.setAttribute('aria-pressed', 'true');
+          document.querySelectorAll('.aria-orb-core, .aria-orb-mini').forEach(el => el.classList.add('is-listening'));
           const lbl = micBtn.querySelector('.aria-mic-text');
           if (lbl) lbl.textContent = 'Escuchando…';
           setStatus('🎙️ Te escucho… habla con naturalidad.');
