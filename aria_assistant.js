@@ -181,23 +181,27 @@
     },
     {
       id: 'cortesia_registro',
-      tags: ['prueba', 'gratis', 'gratuita', 'cortesia', 'registro', 'suscripcion', 'precio', 'cuanto cuesta', 'membresia', 'costo'],
+      tags: ['prueba', 'gratis', 'gratuita', 'cortesia', 'registro', 'suscripcion', 'precio', 'cuanto cuesta', 'membresia', 'costo', 'plan fundador', 'pagar', 'spei', 'klar'],
       display: `
-        <p><strong>🎁 Acceso y Periodo de Cortesía:</strong></p>
-        <p>Actualmente contamos con <strong>acceso de cortesía gratuita por 1 mes</strong> para la cohorte fundadora, para que pruebes el copiloto, las guías y los simuladores sin compromiso y con total transparencia.</p>
-        <p>Puedes solicitar tu lugar directamente desde el botón de registro en la sección <strong>Inicio</strong> de esta plataforma.</p>
+        <p><strong>🎁 30 Días de Cortesía + Licencia Educativa Plan Fundador:</strong></p>
+        <ul>
+          <li><strong>Primer mes gratis (30 días):</strong> pruebas el Copiloto en Telegram, guías y simuladores sin tarjeta y sin cobros automáticos.</li>
+          <li><strong>Plan Fundador Mensual:</strong> <strong>$199 MXN / mes</strong> (licencia educativa cancelable cuando gustes).</li>
+          <li><strong>Plan Fundador Anual:</strong> <strong>$1,990 MXN / año</strong> (ahorras 2 meses al año).</li>
+        </ul>
+        <p>El pago es únicamente por la licencia de uso del software educativo (vía transferencia SPEI en <strong>Klar</strong> solicitada en privado con <code>/planes</code> dentro de Telegram). Nunca tocamos ni custodiamos tu dinero.</p>
       `,
-      spoken: 'Actualmente ofrecemos un mes de cortesía gratuita para que pruebes el copiloto, las guías y los simuladores con total tranquilidad y sin compromiso. Puedes registrarte directamente desde el botón de acceso en la pantalla de Inicio.'
+      spoken: 'Primero tienes treinta días de cortesía gratuita sin tarjeta ni compromisos. Al terminar tu mes, si decides continuar, la licencia educativa Plan Fundador cuesta ciento noventa y nueve pesos al mes, o mil novecientos noventa pesos al año con dos meses gratis, mediante transferencia SPEI en Klar solicitada en privado dentro de Telegram con el comando planes. Nunca tocamos ni custodiamos tu dinero.'
     },
     {
       id: 'privacidad_legal',
-      tags: ['privacidad', 'arco', 'borrar datos', 'indautor', 'autor', 'hilda', 'derechos de autor', 'propiedad intelectual', 'ia'],
+      tags: ['privacidad', 'arco', 'borrar datos', 'indautor', 'autor', 'hilda', 'derechos de autor', 'propiedad intelectual', 'ia', 'folio'],
       display: `
         <p><strong>📜 Privacidad y Propiedad Intelectual:</strong></p>
-        <p>Patrimonio Inteligente es una obra intelectual originaria de <strong>Hilda Belem Ortiz Fuentes</strong>, con gestión de registro autoral ante INDAUTOR y reserva expresa frente a minería de datos e inteligencia artificial (TDM Opt-Out).</p>
+        <p>Patrimonio Inteligente es una obra intelectual originaria de <strong>Hilda Belem Ortiz Fuentes</strong>, registrada ante el <strong>INDAUTOR</strong> bajo el Folio Federal <code>03-2026-120711105400-01</code>, con reserva expresa frente a minería de datos e inteligencia artificial (TDM Opt-Out).</p>
         <p>Tus datos están protegidos conforme a la LFPDPPP y en el bot puedes ejercer tus derechos ARCO en cualquier momento con el comando <code>/borrar_datos</code>. Puedes ver todos los detalles en la pestaña <strong>Legal</strong>.</p>
       `,
-      spoken: 'Patrimonio Inteligente es una obra originaria de Hilda Belem Ortiz Fuentes, protegida bajo las leyes mexicanas de derechos de autor y privacidad. Nunca vendemos tus datos y dentro del bot puedes borrar tu historial en cualquier momento con el comando borrar datos.'
+      spoken: 'Patrimonio Inteligente es una obra originaria de Hilda Belem Ortiz Fuentes, registrada ante el INDAUTOR bajo folio federal y protegida por las leyes mexicanas de derechos de autor y privacidad. Nunca vendemos tus datos y dentro del bot puedes borrar tu historial en cualquier momento con el comando borrar datos.'
     }
   ];
 
