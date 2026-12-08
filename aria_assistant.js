@@ -205,13 +205,13 @@
     },
     {
       id: 'privacidad_legal',
-      tags: ['privacidad', 'arco', 'borrar datos', 'indautor', 'autor', 'hilda', 'derechos de autor', 'propiedad intelectual', 'ia', 'folio'],
+      tags: ['privacidad', 'arco', 'borrar datos', 'indautor', 'autor', 'derechos de autor', 'propiedad intelectual', 'ia', 'folio'],
       display: `
         <p><strong>📜 Privacidad y Propiedad Intelectual:</strong></p>
-        <p>Patrimonio Inteligente es una obra intelectual originaria de <strong>Hilda Belem Ortiz Fuentes</strong>, registrada ante el <strong>INDAUTOR</strong> bajo el Folio Federal <code>03-2026-120711105400-01</code>, con reserva expresa frente a minería de datos e inteligencia artificial (TDM Opt-Out).</p>
+        <p>Patrimonio Inteligente es una obra intelectual registrada ante el <strong>INDAUTOR</strong> bajo el Folio Federal <code>03-2026-120711105400-01</code>, con reserva expresa frente a minería de datos e inteligencia artificial (TDM Opt-Out).</p>
         <p>Tus datos están protegidos conforme a la LFPDPPP y en el bot puedes ejercer tus derechos ARCO en cualquier momento con el comando <code>/borrar_datos</code>. Puedes ver todos los detalles en la pestaña <strong>Legal</strong>.</p>
       `,
-      spoken: 'Patrimonio Inteligente es una obra originaria de Hilda Belem Ortiz Fuentes, registrada ante el INDAUTOR bajo folio federal y protegida por las leyes mexicanas de derechos de autor y privacidad. Nunca vendemos tus datos y dentro del bot puedes borrar tu historial en cualquier momento con el comando borrar datos.'
+      spoken: 'Patrimonio Inteligente es una obra intelectual registrada ante el INDAUTOR bajo folio federal y protegida por las leyes mexicanas de derechos de autor y privacidad. Nunca vendemos tus datos y dentro del bot puedes borrar tu historial en cualquier momento con el comando borrar datos.'
     }
   ];
 
