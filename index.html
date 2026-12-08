@@ -2093,7 +2093,7 @@
             </div>
             <div style="margin-top: 16px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 12px;">
               <span style="color: #64748b;">Lectura: 4 min</span>
-              <a href="#copiloto" onclick="switchActivity('copiloto'); return false;" style="color: #38bdf8; font-weight: 700; text-decoration: none;">Leer Guía →</a>
+              <button type="button" onclick="openFiduciaryArticle('fibras')" style="background: none; border: none; padding: 0; color: #38bdf8; font-weight: 700; cursor: pointer; font-size: 12px;">Leer Guía →</button>
             </div>
           </div>
 
@@ -2106,7 +2106,7 @@
             </div>
             <div style="margin-top: 16px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 12px;">
               <span style="color: #64748b;">Lectura: 5 min</span>
-              <a href="#copiloto" onclick="switchActivity('copiloto'); return false;" style="color: #22c55e; font-weight: 700; text-decoration: none;">Leer Guía →</a>
+              <button type="button" onclick="openFiduciaryArticle('art129')" style="background: none; border: none; padding: 0; color: #22c55e; font-weight: 700; cursor: pointer; font-size: 12px;">Leer Guía →</button>
             </div>
           </div>
 
@@ -2119,10 +2119,104 @@
             </div>
             <div style="margin-top: 16px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 12px;">
               <span style="color: #64748b;">Lectura: 3 min</span>
-              <a href="#confianza" style="color: #f59e0b; font-weight: 700; text-decoration: none;">Ver Análisis →</a>
+              <button type="button" onclick="openFiduciaryArticle('asesor')" style="background: none; border: none; padding: 0; color: #f59e0b; font-weight: 700; cursor: pointer; font-size: 12px;">Ver Análisis →</button>
             </div>
           </div>
         </div>
+
+        <!-- Lector Modal de Artículos Fiduciarios -->
+        <div id="fiduciaryArticleModal" role="dialog" aria-modal="true" aria-labelledby="fiduciaryModalTitle" style="display: none; position: fixed; inset: 0; z-index: 9800; background: rgba(2, 6, 23, 0.82); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 18px;" onclick="if(event.target===this) closeFiduciaryArticle();">
+          <div style="background: #0f172a; border: 1.5px solid rgba(56, 189, 248, 0.35); border-radius: 16px; max-width: 720px; width: 100%; max-height: 86vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,0.65);">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 18px 22px; background: linear-gradient(135deg, rgba(2,132,199,0.22), rgba(15,23,42,0.95)); border-bottom: 1px solid rgba(148,163,184,0.2);">
+              <div>
+                <span id="fiduciaryModalTag" style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #38bdf8;"></span>
+                <h3 id="fiduciaryModalTitle" style="margin: 6px 0 0; font-size: 20px; color: #f8fafc; line-height: 1.3;"></h3>
+              </div>
+              <button type="button" onclick="closeFiduciaryArticle()" aria-label="Cerrar artículo" style="background: rgba(30,41,59,0.9); color: #e2e8f0; border: 1px solid rgba(148,163,184,0.3); border-radius: 8px; padding: 6px 12px; font-size: 14px; font-weight: 700; cursor: pointer; flex-shrink: 0;">✕ Cerrar</button>
+            </div>
+            <div id="fiduciaryModalBody" style="padding: 22px; overflow-y: auto; color: #cbd5e1; font-size: 14.5px; line-height: 1.7;"></div>
+          </div>
+        </div>
+
+        <script>
+          const FIDUCIARY_ARTICLES = {
+            fibras: {
+              tag: 'BIENES RAÍCES / FIBRAs · LECTURA 4 MIN',
+              color: '#38bdf8',
+              title: 'FIBRAs vs. Comprar Departamentos Físicos en México',
+              html: `
+                <p>Muchas personas sueñan con comprar un departamento para vivir de sus rentas, pero chocan con una realidad dura: se necesitan millones de pesos, escrituración cara (6%–8%), hipotecas con intereses altos, mantenimiento, predial y riesgo de inquilinos morosos.</p>
+                <h4 style="color:#38bdf8; margin:16px 0 8px;">¿Qué es una FIBRA inmobiliaria?</h4>
+                <p>Una <strong>FIBRA</strong> (Fideicomiso de Inversión en Bienes Raíces) cotiza en la Bolsa Mexicana de Valores y agrupa cientos de naves industriales, parques logísticos, oficinas o centros comerciales rentados a empresas internacionales (por ejemplo <strong>FIBRAMQ12</strong> o <strong>FMTY14</strong>). Por ley están obligadas a repartir al menos el <strong>95% de su resultado fiscal</strong> entre sus tenedores.</p>
+                <h4 style="color:#38bdf8; margin:16px 0 8px;">Comparativa directa</h4>
+                <ul style="margin:0 0 12px 20px;">
+                  <li><strong>Monto de entrada:</strong> Departamento físico: $1.5M a $3M+ MXN. FIBRA en Bursanet/Actinver: desde <strong>~$15 a $45 MXN por título</strong>.</li>
+                  <li><strong>Liquidez:</strong> Vender un departamento tarda meses. Una FIBRA se vende en segundos en horario de Bolsa (Lun–Vie 08:30–15:00 hrs).</li>
+                  <li><strong>Eficiencia fiscal (Art. 188 LISR):</strong> Cuando una FIBRA distribuye parte de su flujo como <em>Reembolso de Capital</em>, ese pago cae a tu cuenta <strong>exento de retención de ISR</strong>; además, la ganancia de capital al vender títulos de FIBRAs en Bolsa también está exenta de ISR para personas físicas en México.</li>
+                  <li><strong>Cero dolores de cabeza:</strong> No persigues inquilinos ni pagas reparaciones de tuberías; un equipo profesional administra cientos de propiedades diversificadas.</li>
+                </ul>
+                <p style="background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:12px 14px; border-radius:10px; color:#d1fae5; font-size:13.5px;"><strong>💡 Regla educativa:</strong> En el enfoque Core, las FIBRAs funcionan como un generador de flujo trimestral que se reinvierte automáticamente (interés compuesto) para comprar más títulos cada trimestre.</p>
+              `
+            },
+            art129: {
+              tag: 'EFICIENCIA FISCAL / SIC · LECTURA 5 MIN',
+              color: '#22c55e',
+              title: 'El Beneficio del 10% en Bolsa (Artículo 129 de la LISR)',
+              html: `
+                <p>En México, si ganas un sueldo o cobras honorarios profesionales, el ISR puede llegar hasta el <strong>30%–35%</strong>. Sin embargo, la Ley del Impuesto sobre la Renta contempla un incentivo muy poderoso para fomentar el ahorro e inversión productiva en mercados regulados.</p>
+                <h4 style="color:#22c55e; margin:16px 0 8px;">¿Qué establece el Artículo 129 de la LISR?</h4>
+                <p>Las personas físicas que compran y venden acciones o ETFs listados en la Bolsa Mexicana de Valores (BMV), BIVA o el <strong>Sistema Internacional de Cotizaciones (SIC)</strong> —donde cotizan empresas como <strong>Nvidia, Apple, Microsoft</strong> y ETFs como <strong>IVVPESO (S&amp;P 500)</strong> o <strong>QQQM (Nasdaq 100)</strong>— pagan únicamente una <strong>tasa cedular definitiva del 10% sobre la ganancia real</strong> obtenida al vender.</p>
+                <h4 style="color:#22c55e; margin:16px 0 8px;">Tres claves que todo inversionista debe saber</h4>
+                <ul style="margin:0 0 12px 20px;">
+                  <li><strong>Solo pagas cuando vendes con ganancia:</strong> Mientras mantienes tus títulos creciendo durante años (<em>HODL patrimonial</em>), no generas impuesto anual sobre la plusvalía latente; el 100% sigue componiendo.</li>
+                  <li><strong>Se descuenta la inflación:</strong> La ganancia real se calcula ajustando tu costo de compra por inflación (INPC), y tu casa de bolsa regulada (como Actinver / Bursanet) emite tu <strong>Constancia Fiscal Anual</strong> con el cálculo oficial para tu declaración anual del SAT.</li>
+                  <li><strong>Compensación de pérdidas:</strong> Si en un año realizas pérdidas bursátiles, la ley permite amortizarlas contra ganancias de bolsa en los siguientes 10 ejercicios fiscales.</li>
+                </ul>
+                <p style="background:rgba(34,197,94,0.12); border:1px solid rgba(34,197,94,0.3); padding:12px 14px; border-radius:10px; color:#dcfce7; font-size:13.5px;"><strong>⚖️ Aviso fiduciario:</strong> Esta guía es estrictamente educativa. Consulta siempre con tu contador público para aplicar tu constancia fiscal conforme a tu régimen tributario particular.</p>
+              `
+            },
+            asesor: {
+              tag: 'FILOSOFÍA FIDUCIARIA · LECTURA 3 MIN',
+              color: '#f59e0b',
+              title: '¿Por qué no necesitas un Asesor Bancario Caro?',
+              html: `
+                <p>Cuando abres una cuenta en un banco tradicional o fondo mutuo activo en México, es muy común que te cobren entre <strong>1.5% y 2.5% anual de comisión de administración</strong> — ganes o pierdas dinero ese año.</p>
+                <h4 style="color:#f59e0b; margin:16px 0 8px;">El costo invisible del 2% anual en 15 años</h4>
+                <p>Puede sonar pequeño, pero con el interés compuesto en contra, una comisión anual del 2% se come casi <strong>el 25% al 30% de tu patrimonio final</strong> a lo largo de 15 años, dinero que se queda el intermediario en lugar de tu familia.</p>
+                <h4 style="color:#f59e0b; margin:16px 0 8px;">Autonomía con Cero Custodia y Costos Mínimos</h4>
+                <ul style="margin:0 0 12px 20px;">
+                  <li><strong>ETFs indexados de bajo costo:</strong> Instrumentos como <strong>IVVPESO</strong> o <strong>QQQM</strong> cobran apenas <strong>0.03% a 0.15% anual</strong> — hasta 20 veces más baratos que un fondo activo tradicional.</li>
+                  <li><strong>Cero conflicto de interés:</strong> Un vendedor bancario gana comisiones por colocarte los fondos más caros de su banco. Una herramienta educativa y analítica no custodial nunca toca tu dinero ni recibe comisiones ocultas por lo que compres.</li>
+                  <li><strong>Control total a tu nombre:</strong> Tú abres tu propia cuenta regulada en casa de bolsa (Bursanet/Actinver) y en exchange (Bitso), entiendes cada clic que haces y conservas el 100% de tu soberanía financiera.</li>
+                </ul>
+                <p style="background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.3); padding:12px 14px; border-radius:10px; color:#fef3c7; font-size:13.5px;"><strong>🛡️ Principio de Patrimonio Inteligente:</strong> Aprender reglas claras y simples una sola vez te ahorra décadas de comisiones innecesarias y te protege contra estafas.</p>
+              `
+            }
+          };
+          function openFiduciaryArticle(key) {
+            const art = FIDUCIARY_ARTICLES[key];
+            if (!art) return;
+            const modal = document.getElementById('fiduciaryArticleModal');
+            const tagEl = document.getElementById('fiduciaryModalTag');
+            const titleEl = document.getElementById('fiduciaryModalTitle');
+            const bodyEl = document.getElementById('fiduciaryModalBody');
+            tagEl.textContent = art.tag;
+            tagEl.style.color = art.color;
+            titleEl.textContent = art.title;
+            bodyEl.innerHTML = art.html;
+            bodyEl.scrollTop = 0;
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+          }
+          function closeFiduciaryArticle() {
+            const modal = document.getElementById('fiduciaryArticleModal');
+            if (modal) modal.style.display = 'none';
+            document.body.style.overflow = '';
+          }
+          document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeFiduciaryArticle();
+          });
+        </script>
       </div>
     </section>
     <section id="glosario" class="page-section">
@@ -3073,8 +3167,8 @@
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px;">
         <div style="background: rgba(30,41,59,0.7); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 18px;">
-          <div style="color: #10b981; font-weight: 700; font-size: 14px; margin-bottom: 6px;">📜 Gestión Autoral INDAUTOR</div>
-          <p style="color: #94a3b8; font-size: 12.5px; line-height: 1.5; margin: 0;">Obra inédita en proceso de registro formal ante INDAUTOR. Código fuente y memoria técnica bajo custodia confidencial.</p>
+          <div style="color: #10b981; font-weight: 700; font-size: 14px; margin-bottom: 6px;">📜 Registro Oficial INDAUTOR</div>
+          <p style="color: #94a3b8; font-size: 12.5px; line-height: 1.5; margin: 0;">Obra ingresada ante INDAUTOR (Rama Programa de Cómputo) bajo Folio Oficial <strong>03-2026-120711105400-01</strong> (07/12/2026). Código fuente bajo reserva Art. 164 Fracc. II LFDA.</p>
         </div>
         <div style="background: rgba(30,41,59,0.7); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 18px;">
           <div style="color: #38bdf8; font-weight: 700; font-size: 14px; margin-bottom: 6px;">🤖 Blindaje Anti-IA (Reivindicación 11)</div>
