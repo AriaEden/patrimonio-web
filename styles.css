@@ -4101,7 +4101,7 @@ html {
   right: 22px;
   bottom: 84px;
   width: min(410px, calc(100vw - 28px));
-  max-height: min(640px, calc(100vh - 120px));
+  max-height: min(540px, calc(100vh - 165px));
   display: flex;
   flex-direction: column;
   background: rgba(11, 18, 34, 0.97);
@@ -4364,6 +4364,10 @@ html {
 .aria-mic-btn:disabled {
   opacity: 0.45;
   cursor: not-allowed;
+}
+
+.aria-mic-btn[hidden] {
+  display: none !important;
 }
 
 .aria-text-input {

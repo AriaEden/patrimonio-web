@@ -491,6 +491,7 @@
       modeVoiceBtn.setAttribute('aria-checked', String(isVoice));
       modeTextBtn.classList.toggle('is-active', !isVoice);
       modeTextBtn.setAttribute('aria-checked', String(!isVoice));
+      micBtn.hidden = !isVoice;
       micBtn.classList.toggle('is-highlighted', isVoice && hasSpeechRec);
 
       if (!isVoice) {
