@@ -194,6 +194,16 @@
       spoken: 'Primero tienes treinta días de cortesía gratuita sin tarjeta ni compromisos. Al terminar tu mes, si decides continuar, la licencia educativa Plan Fundador cuesta ciento noventa y nueve pesos al mes, o mil novecientos noventa pesos al año con dos meses gratis, mediante transferencia SPEI en Klar solicitada en privado dentro de Telegram con el comando planes. Nunca tocamos ni custodiamos tu dinero.'
     },
     {
+      id: 'ninos_familia',
+      tags: ['ninos', 'ninas', 'hijos', 'menores', 'familia', 'escuela', 'frascos', 'domingo', 'juego', 'aprende jugando', 'padres', 'tutor'],
+      display: `
+        <p><strong>👨‍👩‍👧‍👦 Modo Niños y Niñas (Siempre en Equipo con un Adulto):</strong></p>
+        <p>En la pestaña <strong>Copiloto &amp; Guías</strong> encontrarás el rincón <strong>Aprende Jugando</strong> con el cuento animado, la actividad interactiva de los <strong>3 Frascos Mágicos del Domingo</strong> y el <strong>Reto de las 3 Estrellas</strong>.</p>
+        <p>🛡️ <em>Importante:</em> Es un espacio 100% educativo para jugar acompañado de mamá, papá, docente o tutor. En México, las cuentas reales de ahorro o inversión solo pueden ser abiertas por mayores de 18 años.</p>
+      `,
+      spoken: 'En la sección Copiloto y Guías tenemos el Modo Niños y Niñas con el cuento animado, el juego interactivo de los Tres Frascos Mágicos del Domingo y el Reto de las Tres Estrellas. Es un espacio cien por ciento educativo para aprender siempre acompañados de mamá, papá o un tutor, ya que en México las cuentas reales solo pueden abrirlas mayores de dieciocho años.'
+    },
+    {
       id: 'privacidad_legal',
       tags: ['privacidad', 'arco', 'borrar datos', 'indautor', 'autor', 'hilda', 'derechos de autor', 'propiedad intelectual', 'ia', 'folio'],
       display: `
