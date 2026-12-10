@@ -2,7 +2,7 @@
  * ARIA — Asistente Inclusiva Dual (Voz 🎙️ + Texto ✍️) de Patrimonio Inteligente
  * - Accesibilidad WCAG / Lectores de pantalla (NVDA, JAWS, VoiceOver, TalkBack)
  * - Atajos de teclado: Alt+A (abrir/enfocar), Alt+M (micrófono), Alt+S (silenciar), Esc (cerrar)
- * - Base de conocimiento 100% fiduciaria y cerrada ($0/mes, cero alucinaciones, cero custodia)
+ * - Base de conocimiento 100% educativa y cerrada ($0/mes, cero alucinaciones, cero custodia)
  * ============================================================================ */
 (function () {
   'use strict';
@@ -44,10 +44,10 @@
       tags: ['bitso solo', 'solo bitso', 'como funciona bitso', 'bitso por si solo', 'bitso alpha', 'solo bitcoin', 'puro bitcoin', 'puro bitso', 'cripto solo', 'que es bitso'],
       display: `
         <p><strong>🪙 Cómo funciona Bitso (Bitso Alpha) por sí solo:</strong></p>
-        <p>Bitso es una plataforma regulada que te permite comprar y vender fracciones de Bitcoin (<em>satoshis</em>) directamente con pesos mexicanos vía SPEI, en un <strong>mercado abierto 24/7</strong> (noches y fines de semana incluidos).</p>
+        <p>Bitso es una plataforma de activos virtuales donde compras y vendes fracciones de Bitcoin (<em>satoshis</em>) 24/7. <strong>Nota regulatoria:</strong> en México los depósitos/retiros en pesos (SPEI) operan mediante una IFPE regulada (<em>Nvio Pagos México</em>), mientras que la compraventa y custodia de criptoactivos operan bajo entidad internacional (Gibraltar/GFSC), sin supervisión CNBV/Banxico y sin seguro IPAB.</p>
         <p>Usarlo <strong>por sí solo</strong> bajo nuestra metodología educativa consiste en:</p>
         <ul>
-          <li><strong>Evitar compras por impulso:</strong> en vez del botón rápido caro, se enseña a usar <strong>órdenes Límite Maker en Bitso Alpha</strong> (comisiones reducidas de 0.10% a 0.30%).</li>
+          <li><strong>Evitar compras por impulso:</strong> en vez del botón rápido caro, se enseña a usar <strong>órdenes Límite Maker en Bitso Alpha</strong> (comisiones Maker más bajas que la compra rápida (alrededor de 0.50%–0.60% en nivel inicial BTC/MXN y 0.30% en BTC/USD; puede bajar según volumen; verifica el tarifario vigente en Bitso)).</li>
           <li><strong>Disciplina con termómetro técnico:</strong> monitorear el indicador <strong>RSI</strong> para acumular de forma escalonada en caídas fuertes (sobreventa) y proteger utilidades con un <strong>Escudo Stop-Limit</strong> cuando el mercado sube demasiado.</li>
           <li><strong>Cuidado fundamental:</strong> Bitcoin puede bajar o subir 10% o 20% en pocos días; por eso solo debe usarse con capital que <strong>no necesites a corto plazo</strong>.</li>
         </ul>
@@ -74,7 +74,7 @@
       tags: ['cuando conviene', 'cuando saltar', 'cuando pasar', 'cuando cambiar', 'cuando me conviene hibrido', 'pasar a hibrido', 'saltar a hibrido', 'brincar a hibrido', 'estoy listo', 'cuando combinar', 'momento para hibrido'],
       display: `
         <p><strong>🚀 ¿Cuándo conviene saltar a la Modalidad Híbrida?</strong></p>
-        <p>No hay prisa ni obligación: empezar en una sola plataforma es totalmente sano. Desde un enfoque educativo fiduciario, suele tener sentido dar el salto a la <strong>modalidad híbrida</strong> cuando cumples estas <strong>4 señales de madurez</strong>:</p>
+        <p>No hay prisa ni obligación: empezar en una sola plataforma es totalmente sano. Desde un enfoque educativo prudente, suele tener sentido dar el salto a la <strong>modalidad híbrida</strong> cuando cumples estas <strong>4 señales de madurez</strong>:</p>
         <ol>
           <li><strong>Ya tienes base de tranquilidad:</strong> cuentas con un fondo de emergencia o reserva líquida aparte para imprevistos, de modo que nunca te veas forzado a vender en mal momento.</li>
           <li><strong>Dominas primero una plataforma:</strong> ya sabes fondear por SPEI, leer tu saldo real y colocar una orden límite básica sin sentir nervios.</li>
@@ -91,7 +91,7 @@
       display: `
         <p><strong>🔒 Seguridad y Cero Custodia (Tu dinero siempre está a tu nombre):</strong></p>
         <p><strong>Patrimonio Inteligente nunca recibe, toca ni custodia tu dinero.</strong> Tampoco te pedimos contraseñas bancarias ni llaves privadas.</p>
-        <p>Tu capital permanece al 100% en tus propias cuentas reguladas de <strong>Actinver / Bursanet</strong> o <strong>Bitso</strong>, a tu nombre. Nuestro sistema funciona estrictamente como una herramienta educativa y de monitoreo técnico informativo (conforme al marco del Art. 225 de la LMV): tú siempre conservas el control absoluto y ejecutas tus operaciones manualmente.</p>
+        <p>Tu capital permanece al 100% en tus propias cuentas externas: casas de bolsa reguladas en México (<strong>Actinver / Bursanet</strong> ante CNBV/Indeval) y/o plataformas de activos virtuales (<strong>Bitso</strong>: pesos MXN vía Nvio IFPE; cripto vía entidad extranjera GFSC sin IPAB). Nuestro sistema funciona estrictamente como una herramienta educativa y de monitoreo técnico informativo (conforme al marco del Art. 225 de la LMV): tú siempre conservas el control absoluto y ejecutas tus operaciones manualmente.</p>
       `,
       spoken: 'Tu seguridad es lo primero. Patrimonio Inteligente nunca recibe, toca ni custodia tu dinero, y jamás te pediremos contraseñas ni claves privadas. Tu capital permanece siempre cien por ciento a tu nombre dentro de tus propias cuentas en Actinver o Bitso. Nosotros solo te damos educación financiera y lecturas técnicas informativas para que tú tomes tus propias decisiones.'
     },
@@ -101,13 +101,13 @@
       display: `
         <p><strong>💳 Comisiones reales en cada plataforma:</strong></p>
         <ul>
-          <li><strong>Bitso Alpha (Orden Límite Maker):</strong> alrededor de <strong>0.10% a 0.30%</strong> (mucho más económica que el botón rápido de conversión de la app).</li>
+          <li><strong>Bitso Alpha (Orden Límite Maker):</strong> alrededor de <strong>0.50%–0.60% en BTC/MXN</strong> para cuentas iniciales (0.30% en BTC/USD; baja conforme aumenta el volumen mensual; verifica el tarifario vigente en Bitso).</li>
           <li><strong>Bitso App (Orden rápida / Mercado):</strong> suele ser más alta (0.36% o spread de conversión rápida).</li>
           <li><strong>Actinver / Bursanet (Acciones, ETFs y FIBRAs):</strong> aproximadamente <strong>0.25% + IVA (0.29% neto)</strong> por operación.</li>
           <li><strong>Fondos de deuda propios de Actinver (como ACTIREN B):</strong> <strong>0% comisión de corretaje</strong> al comprar o vender.</li>
         </ul>
       `,
-      spoken: 'Sobre las comisiones: en Bitso Alpha con orden límite Maker pagas aproximadamente entre cero punto diez y cero punto treinta por ciento, mucho menos que usando el botón rápido. En Actinver o Bursanet, comprar acciones, ETFs o FIBRAs cuesta alrededor de cero punto veintinueve por ciento ya con IVA, mientras que fondos de deuda propios como Actiren B tienen cero comisión de corretaje.'
+      spoken: 'Sobre las comisiones: en Bitso Alpha con orden límite Maker la comisión inicial ronda cero punto cincuenta a cero punto sesenta por ciento en pesos mexicanos, menor que el botón rápido, y varía según tu volumen mensual. En Actinver o Bursanet, comprar acciones, ETFs o FIBRAs cuesta alrededor de cero punto veintinueve por ciento ya con IVA, mientras que fondos de deuda propios como Actiren B tienen cero comisión de corretaje.'
     },
     {
       id: 'rsi_indicador',
@@ -133,9 +133,9 @@
           <li><strong>Precio Stop (la alarma):</strong> si el mercado se da la vuelta mientras duermes y toca ese nivel, despierta tu orden.</li>
           <li><strong>Precio Límite (el mínimo aceptado):</strong> el precio mínimo al que aceptas vender para asegurar tu ganancia neta ya libres de comisiones.</li>
         </ul>
-        <p>Así duermes tranquilo sabiendo que una caída brusca no borrará lo que ya ganaste.</p>
+        <p><em>Advertencia técnica:</em> una orden Stop-Limit es una herramienta de apoyo, pero <strong>no garantiza ejecución ni riesgo cero</strong> si el precio cae bruscamente con brecha de liquidez por debajo del límite.</p>
       `,
-      spoken: 'El Escudo de Ganancias es una orden Stop Limit que colocas cuando ya vas ganando. Funciona como un arnés de seguridad: fijas un precio Stop que despierta la orden si el mercado cae mientras duermes, y un precio Límite que asegura tu salida en positivo después de comisiones. Así proteges lo ganado sin estar pegado a la pantalla.'
+      spoken: 'El Escudo de Ganancias es una orden Stop Limit que colocas cuando ya vas ganando. Funciona como un arnés de seguridad: fijas un precio Stop que despierta la orden si el mercado cae mientras duermes, y un precio Límite mínimo aceptado. Recuerda que no existe riesgo cero y en caídas muy bruscas la orden puede no ejecutarse si falta liquidez.'
     },
     {
       id: 'empezar_monto',
@@ -158,11 +158,12 @@
         <p><strong>🏢 FIBRAs inmobiliarias e impuestos básicos en México:</strong></p>
         <p>Las <strong>FIBRAs</strong> te permiten ser copropietario de naves industriales, oficinas o centros comerciales y cobrar <strong>rentas periódicas</strong> en tu cuenta bursátil.</p>
         <ul>
-          <li><strong>Ventaja fiscal (Art. 188 LISR):</strong> cuando una FIBRA distribuye parte de tu pago como <em>Reembolso de Capital</em>, ese flujo está exento de retención de ISR.</li>
-          <li><strong>Acciones y ETFs (Art. 129 LISR):</strong> las ganancias al vender acciones en bolsa pagan una tasa preferencial del 10% sobre la ganancia real, respaldada por tu constancia fiscal anual de la casa de bolsa.</li>
+          <li><strong>FIBRAs (Arts. 187 y 188 LISR):</strong> las distribuciones dependen del aviso oficial de cada emisora: la parte por <em>Resultado Fiscal</em> conlleva <strong>retención provisional del 30% de ISR</strong> (acumulable en Declaración Anual); la parte por <em>Reembolso de Capital</em> no tiene retención inmediata pero reduce tu costo fiscal; y la ganancia de capital al vender en bolsa para personas físicas está exenta.</li>
+          <li><strong>Acciones y ETFs de renta variable (Art. 129 LISR):</strong> tasa definitiva del 10% sobre ganancia real declarable en Declaración Anual (validar compatibilidad si tributas en RESICO).</li>
+          <li><strong>Bitcoin / Criptoactivos:</strong> NO aplica el 10% del Art. 129 LISR; las ganancias tributan bajo reglas generales de la LISR (Enajenación de Bienes / Otros Ingresos). Consulta siempre a un contador.</li>
         </ul>
       `,
-      spoken: 'Las FIBRAs te permiten invertir en bienes raíces industriales o comerciales desde la bolsa y recibir rentas periódicas en tu cuenta. Además, bajo el artículo ciento ochenta y ocho de la Ley del ISR, las distribuciones por reembolso de capital están exentas de retención de impuestos. Y en acciones o ETFs, la ganancia al vender paga una tasa preferencial del diez por ciento con constancia fiscal de tu casa de bolsa.'
+      spoken: 'Las FIBRAs te permiten invertir en bienes raíces industriales o comerciales desde la bolsa y recibir rentas periódicas en tu cuenta. En materia fiscal, las distribuciones de FIBRAs por resultado fiscal tienen retención del treinta por ciento de ISR, mientras que el reembolso de capital no lleva retención inmediata pero ajusta tu costo fiscal. Las ganancias al vender acciones o ETFs de renta variable tributan al diez por ciento en tu declaración anual, mientras que Bitcoin tributa bajo reglas generales del ISR. Consulta siempre a un contador.'
     },
     {
       id: 'bot_telegram',
@@ -186,12 +187,12 @@
         <p><strong>🎁 30 Días de Cortesía + Licencia Educativa Plan Fundador:</strong></p>
         <ul>
           <li><strong>Primer mes gratis (30 días):</strong> pruebas el Copiloto en Telegram, guías y simuladores sin tarjeta y sin cobros automáticos.</li>
-          <li><strong>Plan Fundador Mensual:</strong> <strong>$199 MXN / mes</strong> (licencia educativa cancelable cuando gustes).</li>
-          <li><strong>Plan Fundador Anual:</strong> <strong>$1,990 MXN / año</strong> (ahorras 2 meses al año).</li>
+          <li><strong>Plan Fundador Mensual:</strong> <strong>$199 MXN / mes (IVA incluido)</strong> — sin cargos automáticos.</li>
+          <li><strong>Plan Fundador Anual:</strong> <strong>$1,990 MXN / año (IVA incluido)</strong> — ahorras 2 meses (5 días hábiles de revocación LFPC; CFDI en <code>patrimonio.privacidad@gmail.com</code>).</li>
         </ul>
         <p>El pago es únicamente por la licencia de uso del software educativo (vía transferencia SPEI en <strong>Klar</strong> solicitada en privado con <code>/planes</code> dentro de Telegram). Nunca tocamos ni custodiamos tu dinero.</p>
       `,
-      spoken: 'Primero tienes treinta días de cortesía gratuita sin tarjeta ni compromisos. Al terminar tu mes, si decides continuar, la licencia educativa Plan Fundador cuesta ciento noventa y nueve pesos al mes, o mil novecientos noventa pesos al año con dos meses gratis, mediante transferencia SPEI en Klar solicitada en privado dentro de Telegram con el comando planes. Nunca tocamos ni custodiamos tu dinero.'
+      spoken: 'Primero tienes treinta días de cortesía gratuita sin tarjeta ni compromisos. Al terminar tu mes, si decides continuar, la licencia educativa Plan Fundador cuesta ciento noventa y nueve pesos al mes con IVA incluido, o mil novecientos noventa pesos al año con IVA incluido y dos meses gratis, sin cargos automáticos, mediante transferencia SPEI en Klar solicitada en privado dentro de Telegram con el comando planes. Nunca tocamos ni custodiamos tu dinero.'
     },
     {
       id: 'ninos_familia',
@@ -209,7 +210,7 @@
       display: `
         <p><strong>📜 Privacidad y Propiedad Intelectual:</strong></p>
         <p>Patrimonio Inteligente es una obra intelectual registrada ante el <strong>INDAUTOR</strong> bajo el Folio Federal <code>03-2026-120711105400-01</code>, con reserva expresa frente a minería de datos e inteligencia artificial (TDM Opt-Out).</p>
-        <p>Tus datos están protegidos conforme a la LFPDPPP y en el bot puedes ejercer tus derechos ARCO en cualquier momento con el comando <code>/borrar_datos</code>. Puedes ver todos los detalles en la pestaña <strong>Legal</strong>.</p>
+        <p>Tus datos están protegidos conforme a la LFPDPPP vigente (DOF 20/03/2025) y en el bot puedes ejercer tus derechos ARCO con <code>/borrar_datos</code>. Patrimonio Inteligente no está afiliado ni patrocinado por ninguna casa de bolsa, banco o plataforma mencionada. Consulta la pestaña <strong>Legal</strong>.</p>
       `,
       spoken: 'Patrimonio Inteligente es una obra intelectual registrada ante el INDAUTOR bajo folio federal y protegida por las leyes mexicanas de derechos de autor y privacidad. Nunca vendemos tus datos y dentro del bot puedes borrar tu historial en cualquier momento con el comando borrar datos.'
     }
