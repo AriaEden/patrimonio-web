@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrimonio Inteligente — Edición Escolar Gratuita (Sin Fines Comerciales)</title>
+  <meta name="description" content="Edición escolar 100% gratuita y sin fines comerciales de Patrimonio Inteligente: simulador educativo de ahorro, juegos interactivos en familia y guías pedagógicas.">
+  <style>
+    :root {
+      --bg: #0b1329;
+      --card: #13203d;
+      --card-border: rgba(125, 211, 252, 0.22);
+      --sky: #38bdf8;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --rose: #fb7185;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --soft: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #172a54 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 24px 18px 64px; }
+    .top-banner {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      border-radius: 14px;
+      padding: 12px 18px;
+      font-size: 0.9rem;
+      color: #d1fae5;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .hero {
+      text-align: center;
+      padding: 28px 20px 32px;
+      background: linear-gradient(155deg, rgba(19, 32, 61, 0.92), rgba(11, 19, 41, 0.96));
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      margin-bottom: 28px;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: var(--sky);
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin: 0 0 10px; line-height: 1.2; }
+    .hero p { color: var(--muted); max-width: 740px; margin: 0 auto 18px; }
+    .nav-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 14px; }
+    .nav-pills a {
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .nav-pills a:hover { background: rgba(56, 189, 248, 0.28); }
+    .warn-18 {
+      background: rgba(244, 63, 94, 0.12);
+      border: 1px solid rgba(251, 113, 133, 0.45);
+      border-left: 4px solid var(--rose);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      color: #ffe4e6;
+      font-size: 0.94rem;
+    }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 26px 24px;
+      margin-bottom: 26px;
+    }
+    h2 { margin: 0 0 8px; font-size: 1.45rem; color: #fff; }
+    .sub { color: var(--soft); margin: 0 0 18px; font-size: 0.95rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .box {
+      background: rgba(11, 19, 41, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .big-num { font-size: 1.75rem; font-weight: 800; color: var(--emerald); margin: 4px 0; }
+    label { display: block; font-weight: 700; font-size: 0.9rem; color: var(--muted); margin-bottom: 6px; }
+    input[type="range"] { width: 100%; accent-color: var(--sky); }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .btn-opt {
+      width: 100%;
+      text-align: left;
+      background: rgba(30, 48, 86, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #f8fafc;
+      padding: 10px 14px;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      font-size: 0.92rem;
+    }
+    .btn-opt:hover { background: rgba(56, 189, 248, 0.22); }
+    video { width: 100%; border-radius: 14px; background: #000; display: block; }
+    .disclaimer {
+      font-size: 0.82rem;
+      color: var(--soft);
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      padding-top: 18px;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top-banner">
+      🏫 <strong>EDICIÓN ESCOLAR SEP 100% GRATUITA Y SIN FINES COMERCIALES</strong> · Sin publicidad, sin registros obligatorios, sin venta de servicios y sin recolección de datos personales.
+    </div>
+
+    <header class="hero">
+      <div class="pill">Patrimonio Inteligente · Obra Registrada INDAUTOR (Folio 03-2026-120711105400-01)</div>
+      <h1>Cultura Financiera Clara para Escuelas y Familias</h1>
+      <p>Espacio educativo interactivo diseñado para alumnas, alumnos, madres, padres y docentes. Aprende jugando sobre inflación, ahorro constante, interés compuesto y prevención de fraudes digitales.</p>
+      <div class="nav-pills">
+        <a href="#video-familiar">🎬 Video Animado</a>
+        <a href="#calculadora-escolar">🧮 Calculadora 52 Semanas</a>
+        <a href="#frascos">🏺 3 Frascos del Domingo</a>
+        <a href="#reto-estrellas">⭐ Reto de las 3 Estrellas</a>
+        <a href="#guias-escolares">📘 Guías PDF Gratuitas</a>
+      </div>
+    </header>
+
+    <div class="warn-18">
+      🛡️ <strong>Regla Legal en México (LGDNNA y Código Civil Federal):</strong> Este portal escolar es estrictamente educativo para usarse en el aula o en compañía de mamá, papá, docente o tutor. <strong>En México, abrir cuentas financieras o utilizar aplicaciones de inversión es exclusivo para mayores de 18 años.</strong> Ningún menor debe fondear cuentas ni entregar dinero a terceros.
+    </div>
+
+    <!-- 1. VIDEO EDUCATIVO -->
+    <section id="video-familiar" class="card">
+      <h2>🎬 Video Educativo Familiar: El Secreto de tu Alcancía</h2>
+      <p class="sub">Duración: 1 min 42 s · Pensado para ver en salón de clases o en familia (100% funcional sin internet desde la USB escolar).</p>
+      <video controls poster="poster_ninos.png" playsinline preload="metadata">
+        <source src="video_explicativo_ninos.mp4" type="video/mp4">
+        Tu navegador no soporta video MP4.
+      </video>
+    </section>
+
+    <!-- 2. CALCULADORA 52 SEMANAS E INTERÉS COMPUESTO -->
+    <section id="calculadora-escolar" class="card">
+      <h2>🧮 Calculadora Educativa: Reto de Ahorro e Interés Compuesto</h2>
+      <p class="sub">Compara un escenario hipotético de dinero guardado inmóvil (0%) frente a un escenario educativo con rendimiento compuesto ilustrativo.</p>
+      <div class="grid-2">
+        <div class="box">
+          <label for="wkSave">Ahorro semanal de ejemplo: <strong id="wkSaveLbl" style="color:#38bdf8;">$50 MXN</strong></label>
+          <input id="wkSave" type="range" min="20" max="500" step="10" value="50" oninput="calcSchool()">
+          <br><br>
+          <label for="yrsSave">Horizonte de tiempo (años): <strong id="yrsSaveLbl" style="color:#38bdf8;">10 años</strong></label>
+          <input id="yrsSave" type="range" min="1" max="20" step="1" value="10" oninput="calcSchool()">
+          <br><br>
+          <label for="rateSave">Tasa anual hipotética ilustrativa: <strong id="rateSaveLbl" style="color:#fbbf24;">8% anual</strong></label>
+          <input id="rateSave" type="range" min="0" max="12" step="1" value="8" oninput="calcSchool()">
+        </div>
+        <div class="box">
+          <div>📦 <strong>Ahorro acumulado en alcancía (0%):</strong></div>
+          <div class="big-num" id="resPlain" style="color:#cbd5e1;">$26,000 MXN</div>
+          <div style="margin-top:12px;">🌱 <strong>Escenario hipotético compuesto:</strong></div>
+          <div class="big-num" id="resComp">$39,240 MXN</div>
+          <div id="resDiff" style="color:#fbbf24; font-size:0.9rem; font-weight:700; margin-top:6px;">Diferencia ilustrativa por el tiempo: +$13,240 MXN</div>
+          <p style="font-size:0.78rem; color:#94a3b8; margin-top:10px;">
+            *Ejemplo matemático 100% hipotético y educativo (antes de inflación e impuestos). Los instrumentos reales tienen tasas variables y los rendimientos futuros nunca están garantizados.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. JUEGO 1: LOS 3 FRASCOS MÁGICOS -->
+    <section id="frascos" class="card">
+      <h2>🏺 Actividad Familiar: Tus 3 Frascos del Domingo</h2>
+      <p class="sub">Mueve el control con tu domingo o mesada semanal para practicar cómo repartirlo en equipo con mamá o papá.</p>
+      <div class="box" style="margin-bottom:16px;">
+        <label for="domingoAmt">Tu domingo o ahorro semanal de ejemplo: <strong id="domingoLbl" style="color:#fbbf24;">$100 MXN</strong></label>
+        <input id="domingoAmt" type="range" min="20" max="200" step="10" value="100" oninput="calcJars()">
+      </div>
+      <div class="grid-3">
+        <div class="box" style="border-top:3px solid #38bdf8;">
+          <div style="font-weight:800; color:#38bdf8;">Frasco 1 · Disfrutar Hoy (50%)</div>
+          <div class="big-num" id="jar1" style="color:#38bdf8;">$50 MXN</div>
+          <div style="font-size:0.85rem; color:#cbd5e1;">Para tus gustos conscientes comparando precios.</div>
+        </div>
+        <div class="box" style="border-top:3px solid #fbbf24;">
+          <div style="font-weight:800; color:#fbbf24;">Frasco 2 · Metas Cercanas (30%)</div>
+          <div class="big-num" id="jar2" style="color:#fbbf24;">$30 MXN</div>
+          <div style="font-size:0.85rem; color:#cbd5e1;">Para un libro, bici, tenis o proyecto especial.</div>
+        </div>
+        <div class="box" style="border-top:3px solid #34d399;">
+          <div style="font-weight:800; color:#34d399;">Frasco 3 · Sembrar Futuro (20%)</div>
+          <div class="big-num" id="jar3" style="color:#34d399;">$20 MXN</div>
+          <div style="font-size:0.85rem; color:#cbd5e1;">El frasco de la paciencia y tus sueños grandes.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. JUEGO 2: RETO DE LAS 3 ESTRELLAS -->
+    <section id="reto-estrellas" class="card">
+      <h2>⭐ Quiz Rápido: El Reto de las 3 Estrellas</h2>
+      <p class="sub">Pon a prueba tu escudo financiero respondiendo estas 3 preguntas en familia o en el salón.</p>
+      <div class="grid-3">
+        <div class="box">
+          <div style="font-weight:700; margin-bottom:10px;">1. Si guardas $100 bajo el colchón 10 años, ¿qué pasa por la inflación?</div>
+          <button class="btn-opt" onclick="ans(1,false,this)">Compran más cosas cada año</button>
+          <button class="btn-opt" onclick="ans(1,true,this)">Compran menos cosas porque suben los precios</button>
+          <div id="fb1" style="font-size:0.85rem; margin-top:6px;"></div>
+        </div>
+        <div class="box">
+          <div style="font-weight:700; margin-bottom:10px;">2. Si un desconocido en redes promete «duplicar tu dinero hoy», es:</div>
+          <button class="btn-opt" onclick="ans(2,true,this)">Una señal clásica de estafa digital</button>
+          <button class="btn-opt" onclick="ans(2,false,this)">Una oportunidad segura</button>
+          <div id="fb2" style="font-size:0.85rem; margin-top:6px;"></div>
+        </div>
+        <div class="box">
+          <div style="font-weight:700; margin-bottom:10px;">3. En México, ¿desde qué edad se pueden abrir cuentas financieras reales?</div>
+          <button class="btn-opt" onclick="ans(3,false,this)">Desde los 12 años solos en el celular</button>
+          <button class="btn-opt" onclick="ans(3,true,this)">Solo mayores de 18 años</button>
+          <div id="fb3" style="font-size:0.85rem; margin-top:6px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GUÍAS ESCOLARES PDF GRATUITAS -->
+    <section id="guias-escolares" class="card">
+      <h2>📘 Guías Escolares Descargables (100% Gratuitas)</h2>
+      <p class="sub">Material seguro para alumnos, familias y docentes. Cero enlaces comerciales y cero recolección de datos.</p>
+      <div class="grid-2">
+        <div class="box">
+          <h3 style="margin:0 0 6px; color:#38bdf8;">Manual de Primera Vez por Edades</h3>
+          <p style="font-size:0.88rem; color:#cbd5e1; margin:0 0 12px;">Bloque infantil (6–12), bloque juvenil 100% libreta/simulador (13–17) y guía introductoria para adultos (+18).</p>
+          <a class="btn" href="MANUAL_DE_PRIMERA_VEZ_POR_EDADES.pdf" target="_blank" rel="noopener noreferrer">📥 Abrir Manual PDF</a>
+        </div>
+        <div class="box">
+          <h3 style="margin:0 0 6px; color:#fbbf24;">Ficha Informativa: Bitcoin y Satoshis</h3>
+          <p style="font-size:0.88rem; color:#cbd5e1; margin:0 0 12px;">Explicación clara y equilibrada de qué son los satoshis (fracciones de Bitcoin), sus riesgos reales de volatilidad y la regla legal +18.</p>
+          <a class="btn" href="FICHA_INFOGRAFICA_BITCOIN_PARA_TODOS.pdf" target="_blank" rel="noopener noreferrer">📥 Abrir Ficha PDF</a>
+        </div>
+      </div>
+      <div class="disclaimer">
+        <strong>Marco Legal y Transparencia Escolar:</strong> Material estrictamente educativo desarrollado por <strong>Patrimonio Inteligente</strong> (Obra Registrada INDAUTOR · Folio Federal <code>03-2026-120711105400-01</code>). No constituye asesoría en inversiones ni recomendación personalizada (Art. 225 LMV), no capta ni custodia recursos y no recaba datos personales ni cookies en esta edición escolar (LFPDPPP vigente DOF 20/03/2025). Todas las marcas mencionadas en los materiales pertenecen a sus respectivos titulares y se citan sin afiliación ni patrocinio (LFPPI). Contacto institucional para escuelas y docentes: <code>patrimonio.privacidad@gmail.com</code>.
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function fmt(n) { return '$' + Math.round(n).toLocaleString('es-MX') + ' MXN'; }
+    function calcSchool() {
+      var w = Number(document.getElementById('wkSave').value);
+      var y = Number(document.getElementById('yrsSave').value);
+      var r = Number(document.getElementById('rateSave').value) / 100;
+      document.getElementById('wkSaveLbl').textContent = fmt(w);
+      document.getElementById('yrsSaveLbl').textContent = y + (y === 1 ? ' año' : ' años');
+      document.getElementById('rateSaveLbl').textContent = Math.round(r * 100) + '% anual';
+      var plain = w * 52 * y;
+      var comp = plain;
+      if (r > 0) {
+        var rw = r / 52;
+        var n = y * 52;
+        comp = w * ((Math.pow(1 + rw, n) - 1) / rw);
+      }
+      document.getElementById('resPlain').textContent = fmt(plain);
+      document.getElementById('resComp').textContent = fmt(comp);
+      document.getElementById('resDiff').textContent = 'Diferencia ilustrativa por el tiempo: +' + fmt(Math.max(0, comp - plain));
+    }
+    function calcJars() {
+      var d = Number(document.getElementById('domingoAmt').value);
+      document.getElementById('domingoLbl').textContent = fmt(d);
+      document.getElementById('jar1').textContent = fmt(d * 0.50);
+      document.getElementById('jar2').textContent = fmt(d * 0.30);
+      document.getElementById('jar3').textContent = fmt(d * 0.20);
+    }
+    function ans(q, ok, btn) {
+      var el = document.getElementById('fb' + q);
+      if (ok) {
+        el.innerHTML = '<span style="color:#34d399; font-weight:700;">⭐ ¡Correcto! Ganaste una estrella financiera.</span>';
+      } else {
+        el.innerHTML = '<span style="color:#fbbf24;">💡 ¡Intenta la otra opción! Recuerda lo aprendido en clase.</span>';
+      }
+    }
+    calcSchool();
+    calcJars();
+  </script>
+</body>
+</html>
